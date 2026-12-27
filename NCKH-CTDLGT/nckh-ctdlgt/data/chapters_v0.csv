@@ -1,0 +1,9 @@
+chapter_id,order,name_vi,slide_chapter,note
+CH01,1,Chương 1: Tổng quan về cấu trúc dữ liệu và giải thuật,Chương I,
+CH02,2,Chương 2: Cấu trúc dữ liệu mảng,Chương II,
+CH03,3,Chương 3: Cấu trúc dữ liệu kiểu danh sách,Chương III + Chương IV,Slide tách Stack/Queue (III) và danh sách liên kết (IV); repo gộp thành một chương
+CH04,4,Chương 4: Cấu trúc dữ liệu kiểu cây,Chương V,
+CH05,5,Chương 5: Cấu trúc dữ liệu kiểu đồ thị,Chương VI,
+CH06,6,Chương 6: Sắp xếp dữ liệu,Chương VII,Slide gộp sắp xếp và tìm kiếm thành một chương
+CH07,7,Chương 7: Tìm kiếm,Chương VII,Slide gộp sắp xếp và tìm kiếm thành một chương
+CH08,8,Chương 8: Mô hình xử lý ngoài,,Không có trong bộ slide đã gửi
